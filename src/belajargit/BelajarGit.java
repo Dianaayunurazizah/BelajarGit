@@ -17,6 +17,7 @@ public class BelajarGit {
         // TODO code application logic here
         System.out.println("MY NAME IS DYANA AYU NUR AZIZAH");
         System.out.println("I'M FORM JATIGREGES VILLAGE");
+        System.out.println("MY HOBBY IS READING BOOK");
     }
     
 }
